@@ -1,8 +1,0 @@
-# The GitHub Actions check runner installs the same Quarto release used for local verification.
-[tools."http:quarto"]
-version = "1.11.9"
-strip_components = 1
-bin_path = "bin"
-
-[tools."http:quarto".platforms]
-linux-x64 = { url = "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.9/quarto-1.11.9-linux-amd64.tar.gz", checksum = "sha256:9d037baa3b38ffac7217edca1d2e53760b0fab4d5749220740a32056e03a1530" }
